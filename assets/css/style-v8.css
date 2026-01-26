@@ -3538,9 +3538,29 @@ lord-icon {
 
 /* For blockchain card  */
 @media only screen and (max-width:1000px) {
-     .blockchain-card{display: block;}
+    .sponsor-card-container{
+        flex-direction: column;
+    }
+     .blockchain-card{display: block;
+        width: 100%;}
     }
 
+@media only screen and (max-width:480px) {
+    .sponsor-card-container{
+        gap: 30px;
+    }
+
+    .card-girl, .card-genai{
+        margin-top: 40px;
+    }
+    .blockchain-card-container{
+        margin-top: 20px;
+    }
+
+    .base44-card-1, .base44-card-2, .base44-card-3{
+        margin-top: 60px !important;
+    }
+}
 
 
 
