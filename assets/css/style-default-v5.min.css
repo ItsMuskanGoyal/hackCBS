@@ -33,6 +33,8 @@ p {
   line-height: 2.6rem;
 }
 
+
+
 body {
   background: #040709;
 }
@@ -164,7 +166,7 @@ table th {
 a.active,
 a:focus,
 a:hover {
-  color: #45B6BC;
+  color: var(--light-pink) !important;
   -moz-transition-duration: 0.3s;
   -webkit-transition-duration: 0.3s;
   -o-transition-duration: 0.3s;
@@ -6378,13 +6380,13 @@ button:hover:after {
     margin-top: 4vw;
   }
   .navbar-default .navbar-toggle span {
-    background-color: #45B6B6 !important;
+    background-color: var(--light-pink) !important;
     width: 26px;
     height: 3px;
   }
   .navbar-default .navbar-toggle:focus,
   .navbar-default .navbar-toggle:hover {
-    background-color: #45B6B6;
+    background-color: var(--light-pink);
   }
   .navbar-default .navbar-toggle:focus span,
   .navbar-default .navbar-toggle:hover span {
@@ -11019,7 +11021,7 @@ blockquote.lgx-testi-single:before {
   line-height: 45px;
 }
 .lgx-social-footer li:hover {
-  background: #d9b7eb;
+  /* background: #d9b7eb; */
   color: #d9b7eb;
   border-radius: 50%;
 }
@@ -11039,7 +11041,7 @@ blockquote.lgx-testi-single:before {
   opacity: 1;
 }
 .lgx-social-footer:hover > li:hover a {
-  background: #68777d;
+  /* background: #68777d; */
 }
 .lgx-footer-area {
   /* display: flex;
@@ -11899,7 +11901,7 @@ blockquote.lgx-testi-single:before {
   width: 30px;
   content: ' ';
   position: absolute;
-  border-top: solid 3px #fe4e46;
+  border-top: solid 3px #c72dff !important;
   left: 0;
   top: 0;
 }
@@ -11938,7 +11940,7 @@ blockquote.lgx-testi-single:before {
 }
 
 .section_title .title-dark:before{
-  border-top: solid 3px #45B6BC;
+  border-top: solid 3px #c72dff;
 }
 
 .icon_box_one,
@@ -12150,25 +12152,25 @@ blockquote.lgx-testi-single:before {
 
 /* Facebook icon */
 .lgx-social-footer li a .fa-facebook-f {
-  color: #45B6B6;
+  color: var(--light-pink);
 }
 
 /* Twitter icon */
 .lgx-social-footer li a .fa-twitter {
-  color: #45B6B6;
+  color: var(--light-pink);
 }
 
 /* Instagram icon */
 .lgx-social-footer li a .fa-instagram {
-  color: #45B6B6;
+  color: var(--light-pink);
 }
 
 /* LinkedIn icon */
 .lgx-social-footer li a .fa-linkedin-in {
-  color: #45B6B6;
+  color: var(--light-pink);
 }
 
 /* YouTube icon */
 .lgx-social-footer li a .fa-youtube {
-  color: #45B6B6;
+  color: var(--light-pink);
 }
